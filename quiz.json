@@ -1,0 +1,123 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Cuál es la función principal de los incisivos?",
+      "opciones": [
+        "Cortar los alimentos",
+        "Desgarrar los alimentos",
+        "Triturar los alimentos",
+        "Moler los alimentos"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Los incisivos están ubicados en la parte frontal de la boca y ayudan principalmente a cortar los alimentos."
+    },
+
+    {
+      "pregunta": "¿Cuál es la función principal de los caninos?",
+      "opciones": [
+        "Cortar los alimentos",
+        "Desgarrar los alimentos",
+        "Triturar los alimentos",
+        "Masticar y moler"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Los caninos tienen una forma puntiaguda y ayudan principalmente a desgarrar los alimentos."
+    },
+
+    {
+      "pregunta": "¿Qué dientes ayudan principalmente a aplastar y triturar los alimentos?",
+      "opciones": [
+        "Incisivos",
+        "Caninos",
+        "Premolares",
+        "Dientes frontales"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Los premolares tienen superficies que ayudan a aplastar y triturar los alimentos."
+    },
+
+    {
+      "pregunta": "¿Cuál es la función principal de los molares?",
+      "opciones": [
+        "Cortar",
+        "Desgarrar",
+        "Triturar y moler",
+        "Hablar"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Los molares tienen superficies amplias que permiten triturar y moler los alimentos."
+    },
+
+    {
+      "pregunta": "¿Cuántos incisivos suele tener una persona con dentición permanente completa?",
+      "opciones": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Normalmente hay 8 incisivos: 4 superiores y 4 inferiores."
+    },
+
+    {
+      "pregunta": "¿Cuántos caninos suele tener una persona?",
+      "opciones": [
+        "2",
+        "4",
+        "8",
+        "12"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Normalmente tenemos 4 caninos: 2 superiores y 2 inferiores."
+    },
+
+    {
+      "pregunta": "¿Cuántos premolares suele tener una persona?",
+      "opciones": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Normalmente hay 8 premolares: 4 superiores y 4 inferiores."
+    },
+
+    {
+      "pregunta": "¿Cuántos dientes permanentes puede tener una persona si se cuentan los terceros molares?",
+      "opciones": [
+        "20",
+        "24",
+        "28",
+        "32"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "La dentición permanente completa puede tener 32 dientes contando los cuatro terceros molares, conocidos como muelas del juicio."
+    },
+
+    {
+      "pregunta": "¿Dónde se encuentran principalmente los molares?",
+      "opciones": [
+        "En la parte frontal",
+        "En la parte posterior",
+        "En los labios",
+        "Debajo de la lengua"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Los molares se encuentran en la parte posterior de las arcadas dentales."
+    },
+
+    {
+      "pregunta": "¿Cómo se conocen también los terceros molares?",
+      "opciones": [
+        "Paletas",
+        "Colmillos",
+        "Muelas del juicio",
+        "Dientes frontales"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Los terceros molares son conocidos comúnmente como muelas del juicio."
+    }
+  ]
+}
